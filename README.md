@@ -9,7 +9,7 @@ to install node js go to [nodejs](https://nodejs.org/en/download/)
 to install pnpm run the following command
 
 ```bash
-npm install -g pnpm
+npm install -g pnpm # version 10 or later
 ```
 
 if you want to run the project using docker make sure you have installed docker.
