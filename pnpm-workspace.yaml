@@ -1,0 +1,4 @@
+# Security floors for transitive packages whose parents still pin a vulnerable range.
+overrides:
+  # babel-preset-solid pins the previous major
+  parse5: ^8.1.1
