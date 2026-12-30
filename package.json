@@ -26,28 +26,28 @@
     "changeset": "changeset"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
-    "@tailwindcss/vite": "^4.3.3",
+    "@changesets/cli": "^3.2.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@tailwindcss/vite": "^4.3.5",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "oxfmt": "^0.72.0",
-    "oxlint": "^1.87.0",
-    "prettier": "^3.9.9",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3",
+    "lint-staged": "^17.7.1",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
     "vite": "^8.4.6",
-    "vite-plugin-solid": "^2.11.14"
+    "vite-plugin-solid": "^2.11.17"
   },
   "dependencies": {
-    "@kobalte/core": "^0.13.14",
-    "@solidjs/router": "^1.0.0",
+    "@kobalte/core": "^2.1.2",
+    "@solidjs/router": "^2.0.1",
     "axios": "^1.23.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-solid": "^1.54.0",
-    "solid-js": "^1.9.17",
-    "tailwind-merge": "^3.7.0"
+    "lucide-solid": "^1.96.0",
+    "solid-js": "^2.0.6",
+    "tailwind-merge": "^3.7.3"
   }
 }
